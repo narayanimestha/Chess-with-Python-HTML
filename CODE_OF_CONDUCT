@@ -1,1 +1,31 @@
-Be good
+Code of Conduct
+
+Our Pledge
+
+We are committed to fostering an open, welcoming, respectful, and inclusive environment for everyone interacting with this repository, its demos, and its discussions—including classmates, teammates, reviewers, judges, and contributors.
+
+Expected Behavior
+
+Be respectful and constructive: Communicate clearly, kindly, and professionally when giving feedback, asking questions, or reporting issues.
+
+Act with academic and competition integrity: Follow all course rules, hackathon/competition guidelines, and originality policies. Do not submit plagiarized work, fabricate results, or share restricted exam/judging materials.
+
+Keep code and demos safe: Never commit API keys, passwords, private tokens, or personal data to source control. Use runtime inputs or environment variables instead.
+
+Respect boundaries and privacy: Do not spam, harass, dox, or push disruptive content in issues, pull requests, or live demos.
+
+Unacceptable Behavior
+
+Examples of unacceptable behavior include:
+
+Harassment, intimidation, discrimination, or personal attacks
+
+Cheating, unauthorized collaboration during solo evaluations, or misrepresenting authorship
+
+Uploading secrets, credentials, or malicious code
+
+Repeatedly posting off-topic, abusive, or disruptive content
+
+Reporting Issues
+
+If you experience or witness behavior that violates this Code of Conduct (or spot a security/credential leak in a submission), please report it promptly to the project maintainer or the relevant course/event organizer with relevant details so it can be addressed fairly.
