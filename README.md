@@ -1,5 +1,3 @@
-# Chess-with-Python-HTML
-├── app.py
-├── requirements.txt
-└── templates/
-    └── index.html
+Simple Interest Calculator
+
+A clean and interactive Simple Interest Calculator built.
